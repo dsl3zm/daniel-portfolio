@@ -12,6 +12,20 @@ import { MatButtonModule } from '@angular/material/button';
 export class ProjectsPageComponent {
   projects = signal([
     {
+      title: 'Conquest',
+      description: 'A turn-based world-domination strategy game for Android, built with Kotlin and Jetpack Compose. ' +
+        'It has seven maps, CPU opponents at three difficulty levels, and pass-and-play for up to six players',
+      image: 'conquest.jpg',
+      link: 'https://github.com/dsl3zm/conquest'
+    },
+    {
+      title: 'Blackjack',
+      description: 'A casino-style blackjack game for Android, built with Kotlin and Jetpack Compose. ' +
+        'It has a six-deck shoe, splits, double downs, and a bankroll that carries over between sessions',
+      image: 'blackjack.jpg',
+      link: 'https://github.com/dsl3zm/blackjack'
+    },
+    {
       title: 'Spotlight search for linux',
       description: 'I created a version of spotlight search for linux using python and ' +
         'gtk 4. It allows users to quickly search for files and applications on their linux system',
